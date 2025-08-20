@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta http-equiv="Content-Security-Policy" content="script-src 'self'">
+        <title>CharChain</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <button id="menu-toggle-btn" aria-label="Toggle Menu" aria-expanded="false">
+            <img src="assets/menu.svg" alt="Menu Icon" id="menu-icon"/>
+        </button>
+
+        <aside id="side-panel">
+            <header class="app-header">
+                <img src="./assets/charchain.svg" alt="CharChain Logo" class="logo">
+                <h1>CharChain</h1>
+            </header>
+
+            <div class="input-section">
+                <label for="char-input" class="sr-only">Character Sequence</label>
+                <input type="text" id="char-input" placeholder="Enter a string...">
+                <button id="generate-btn">
+                    <span class="btn-text">Generate</span>
+                    <div class="spinner" style="display: none;"></div>
+                </button>
+            </div>
+            <p id="performance-warning" class="warning" style="display: none;">
+                Attention: Long inputs may require considerable processing time.
+            </p>
+
+             <div class="results-header">
+                <h2 id="results-counter">Unique Results: 0</h2>
+                <div class="action-buttons">
+                    <button id="copy-btn">Copy</button>
+                    <button id="clear-btn">Clear</button>
+                </div>
+            </div>
+        </aside>
+
+        <main id="results-output" class="results-grid" aria-live="polite" aria-atomic="true">
+             <p class="placeholder">Permutations will appear here...</p>
+        </main>
+
+        <script src="./renderer.js"></script>
+    </body>
+    </html>

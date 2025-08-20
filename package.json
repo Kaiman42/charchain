@@ -1,0 +1,20 @@
+{
+  "name": "charchain",
+  "version": "1.0.0",
+  "description": "A high-performance desktop application for generating unique character permutations.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "keywords": [
+    "electron",
+    "permutation",
+    "generator"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^28.0.0"
+  },
+  "dependencies": {}
+}
